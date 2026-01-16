@@ -1,0 +1,196 @@
+*{
+    margin:0;
+}
+body{
+     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, Helvetica, Arial, sans-serif;
+}
+#container{
+    height: auto;
+    /* background-image: url("../images/background.jpg"); */
+    
+}
+#menu-toggle{
+    display:none;
+}
+
+#menu-icon{
+    color:white;
+    font-size:26px;
+    cursor:pointer;
+    display:none;
+    float:right;
+    margin-right:15px;
+    margin-top:-10px;
+}
+
+#nav{
+    background-color: black;
+    color:white;
+    width:100%;
+    height:30px;
+    padding-top:10px;
+  
+}
+nav ul{
+    list-style: none;
+    margin-top:12px;
+  
+}
+#nav ul li{
+    display: inline;
+    padding:22px;  
+     font-weight: bold;
+}
+#nav ul li a{
+     color: white;
+     text-decoration: none;
+    
+}
+#logo{
+    height: 30px;
+    width:50px;
+    float: left;
+    margin-left:15px;
+  
+}
+#logoimage{
+    height:50px;
+    width:50px;
+    margin-top:-15px;
+}
+#search{
+    height: 30px;
+    width:50px;
+    float: left;
+    margin-left:660px;
+     /* background-color: blue;   */
+     margin-top:-18px;
+}
+#backimg{
+    height: 1000px;
+    width:100%;
+}
+#details{
+    width:60%;
+    height: auto;
+    background-color: white;
+    color:black;
+    margin-left:10px;
+}
+#frame{
+    width:100%;
+    /* background-color: brown; */
+    height:400px;
+    margin-top: 10px;
+}
+#iframe{
+    height:180px;
+    width:29%;
+    padding:10px;
+    /* background-color: blueviolet; */
+    float:left;
+    margin-left:13px;
+    border-style: solid;
+    
+}
+#band{
+    height:500px;
+    width:95%;
+    /* background-color: rgb(102, 102, 138); */
+    padding:10px;
+}
+#band h3,h4{
+    text-align: center;
+}
+#band img{
+    height:450px;
+    width:60%;
+    margin-left:187px;
+    margin-top:10px;
+}
+
+@media (max-width:400px){
+    #nav{
+        height:50px;
+        /* padding-bottom:10px; */
+    }
+     #container{
+        height:auto;
+     }
+    /* hide menu */
+    #list{
+        display:none;
+        width:100%;
+        background:black;
+        margin-top:5px;
+    }
+
+    /* vertical list */
+    #list li{
+        display:block;
+        padding:12px ;
+        text-align:center;
+    }
+
+    /* show hamburger */
+    #menu-icon{
+        display:block;
+    }
+
+    /* hide search */
+    #search{
+        display:none;
+    }
+
+    /* show menu when checked */
+    #menu-toggle:checked ~ #list{
+        display:inline-block;
+    }
+    #explore{
+    margin-left:10px;
+    text-align:center;
+    font-size:40px;
+}
+#details{
+    width:100%;
+    height: auto;
+    background-color: white;
+    color:black;
+    margin-left:40px;
+}
+#details h2{
+    margin-top:30px;
+}
+#frame{
+    width:100%;
+    /* background-color: brown; */
+    height:400px;
+    margin-top: 10px;
+}
+#iframe{
+    height:150px;
+    width:90%;
+    padding:10px;
+    /* background-color: blueviolet; */
+    float:left;
+    margin-left:8px;
+    border-style: solid;
+    
+}
+#band{
+    height:500px;
+    width:95%;
+    /* background-color: rgb(102, 102, 138); */
+    padding:10px;
+}
+#band h3,h4{
+    text-align: center;
+}
+#band img{
+    height:450px;
+    width:90%;
+    margin-left:18px;
+    margin-top:10px;
+}
+}

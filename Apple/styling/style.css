@@ -1,0 +1,466 @@
+*{
+    margin:0;
+}
+body{
+     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, Helvetica, Arial, sans-serif;
+}
+#menu-toggle{
+    display:none;
+}
+
+#menu-icon{
+    color:white;
+    font-size:26px;
+    cursor:pointer;
+    display:none;
+    float:right;
+    margin-right:15px;
+    margin-top:-10px;
+}
+#container{
+    height: 1400px;
+    background-image: url("../images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+#nav{
+    background-color: black;
+    color:white;
+    width:100%;
+    height:30px;
+    padding-top:10px;
+  
+}
+nav ul{
+    list-style: none;
+    margin-top:12px;
+  
+}
+#nav ul li{
+    display: inline;
+    padding:22px;  
+     font-weight: bold;
+}
+#nav ul li a{
+     color: white;
+     text-decoration: none;
+    
+}
+#logo{
+    height: 30px;
+    width:50px;
+    float: left;
+    margin-left:15px;
+  
+}
+#logoimage{
+    height:50px;
+    width:50px;
+    margin-top:-15px;
+}
+#search{
+    height: 30px;
+    width:50px;
+    float: left;
+    margin-left:660px;
+     /* background-color: blue;   */
+     margin-top:-18px;
+}
+#backimg{
+    height: 1000px;
+    width:100%;
+}
+#iphone17{
+     height: 300px;
+     width: 99.7%;
+     /* background-image: url("images/background.jpg"); */
+     /* background-color: yellowgreen; */
+         border-style: solid;
+    border-color: white;
+    border-width: 1px;
+    }
+#left17{
+    float: left;
+    /* background-color: brown; */
+    height:200px;
+    width: 50%;
+    color: white;
+   
+}
+#left17 p{
+    margin-top:60px;
+    margin-left:70px;
+    font-size: 50px;
+    font-weight: bold;
+}
+#left17 h1{
+     margin-top:20px;
+    margin-left:97px;
+    margin-left: 120px;
+}
+#right17{
+    height:300px;
+    float:left;
+    width:50%;
+}
+#pro17{
+    height:500px;
+    width:60%;
+    margin-top:-90px;
+    margin-left:40px;
+}
+/* #mack{
+    height:500px;
+    width:99.5;
+    border-style: solid;
+    border-color:white;
+    border-width:1px;
+} */
+#full{
+    height:400px;
+    width:100%;
+}
+#wleft{
+    height: 350px;
+    width:50%;
+    float: left;
+    background-color:white;
+    border-right-style: solid;
+    color:black;
+}
+#watchimg{
+    height:200px ;
+    width: 50%;
+    margin-top:70px;
+    margin-left:30px;
+}
+#wright{
+    height: 350px;
+    width:49.5%;
+    float:right;
+    background-color: white;
+}
+#watchpara{
+    height:100px;
+    width:50%;
+    /* background-color:grey; */
+    margin-top:-150px;
+    margin-left:240px;
+}
+#watch{
+    font-size:30px;
+    color:black;
+    margin-left:72px;
+    margin-top:-47px;
+    
+}
+#watchpara img{
+    height:40px;
+     width:60px;
+     margin-left: 20px;
+     font-weight: bold;
+}
+#orangewatch{
+    color:orange;
+    font-size:20px;
+    margin-left:75px;
+    margin-top:-3px;
+    font-weight: bold;
+}
+#fullScreen{
+    color:black;
+    font-size:20px;
+    margin-left:-5px;
+    /* font-weight: bold; */
+    text-align:center;
+}
+#mini{
+    height:220px;
+    width:60%;
+    margin-top:55px;
+}
+#mini img{
+    height:240px;
+    width:100%;
+}
+#minipara{
+    background-color: rgb(176, 112, 29);
+    /* width:100px; */
+}
+#minip{
+    width:40%;
+    margin-top:-170px;
+    margin-left:300px;
+    font-size:27px;
+    color:black;
+    /* font-weight: bold; */
+}
+#mega{
+      margin-left:320px;
+      width:100px;
+}
+#mackbook{
+    height: 500px;
+}
+#mackp{
+    color:white;
+     font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+#super{
+    color:white;
+     font-size: 25px;
+     text-align:center;
+}
+#mackimg{
+    height:300px;
+     /* background-color:brown ; */
+     border-bottom-style: solid;
+     border-color:white; 
+}
+#mackimage{
+    height:500px;
+    width:40%;
+    margin-top:-100px;
+    margin-left:280px;
+}
+#details{
+    font-size:20px;
+    color:white;
+    text-align: center;
+}
+#links{
+    width:99%;
+}
+#first{
+    color:white;
+    margin-top:-70px;
+    margin-left:10px;
+}
+#second{
+    color:white;
+    margin-left:10px;
+}
+/* Responsive Website */
+@media (max-width:400px){
+
+    #nav{
+        height:50px;
+        /* padding-bottom:10px; */
+    }
+     #container{
+        height:auto;
+     }
+    /* hide menu */
+    #list{
+        display:none;
+        width:100%;
+        background:black;
+        margin-top:10px;
+    }
+
+    /* vertical list */
+    #list li{
+        display:block;
+        padding:12px ;
+        text-align:center;
+    }
+
+    /* show hamburger */
+    #menu-icon{
+        display:block;
+    }
+
+    /* hide search */
+    #search{
+        display:none;
+    }
+
+    /* show menu when checked */
+    #menu-toggle:checked ~ #list{
+        display:inline-block;
+    }
+  #iphone17{
+     height: 300px;
+     width: 99.7%;
+     /* background-image: url("images/background.jpg"); */
+     /* background-color: yellowgreen; */
+         /* border-style: solid; */
+    /* border-color: white;
+    border-width: 1px; */
+      margin-top:20px;
+
+    }
+#left17{
+    float: left;
+    /* background-color: brown; */
+    height:200px;
+    width: 50%;
+    color: white;
+  
+}
+#left17 p{
+    margin-top:100px;
+    margin-left:65px;
+    font-size: 19px;
+    font-weight: bold;
+}
+#left17 h1{
+     margin-top:0px;
+    margin-left:97px;
+    margin-left: 79px;
+    font-size:19px;
+}
+#right17{
+    height:300px;
+    float:left;
+    width:50%;
+}
+#pro17{
+    height:500px;
+    width:80%;
+    margin-top:-90px;
+    margin-left:10px;
+}
+/* #mack{
+    height:500px;
+    width:99.5;
+    border-style: solid;
+    border-color:white;
+    border-width:1px;
+} */
+#full{
+    height:400px;
+    width:100%;
+}
+#wleft{
+    height: 350px;
+    width:100%;
+    float: left;
+    background-color:white;
+    /* border-right-style: solid; */
+    color:black;
+    border-bottom-style: solid;
+}
+#watchimg{
+    height:200px ;
+    width: 50%;
+    margin-top:70px;
+    margin-left:10px;
+}
+#wright{
+    height: 350px;
+    width:100%;
+    float:right;
+    background-color: white;
+    border-bottom-style: solid;
+}
+#watchpara{
+    height:100px;
+    width:50%;
+    /* background-color:grey; */
+    margin-top:-150px;
+    margin-left:190px;
+}
+#watch{
+    font-size:30px;
+    color:black;
+    margin-left:72px;
+    margin-top:-47px;
+    
+}
+#watchpara img{
+    height:40px;
+     width:60px;
+     margin-left: 20px;
+     font-weight: bold;
+}
+#orangewatch{
+    color:orange;
+    font-size:20px;
+    margin-left:75px;
+    margin-top:-3px;
+    font-weight: bold;
+}
+#fullScreen{
+    color:black;
+    font-size:20px;
+    margin-left:-5px;
+    /* font-weight: bold; */
+    text-align:center;
+}
+#mini{
+    height:220px;
+    width:60%;
+    margin-top:55px;
+}
+#mini img{
+    height:240px;
+    width:100%;
+}
+#minipara{
+    background-color: rgb(176, 112, 29);
+    /* width:100px; */
+}
+#minip{
+    width:50%;
+    margin-top:-170px;
+    margin-left:220px;
+    font-size:27px;
+    color:black;
+    /* font-weight: bold; */
+}
+#mega{
+      margin-left:240px;
+      width:100px;
+}
+#mackbook{
+    height:500px;
+}
+#mackp{
+    color:white;
+     font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+#super{
+    color:white;
+     font-size: 25px;
+     text-align:center;
+}
+#mackimg{
+    height:200px;
+     /* background-color:brown ; */
+     /* border-bottom-style: solid;
+     border-color:white;  */
+}
+#mackimage{
+    height:500px;
+    width:70%;
+    margin-top:-140px;
+    margin-left:60px;
+}
+#details{
+    font-size:20px;
+    color:white;
+    text-align: center;
+}
+#links{
+    width:99%;
+}
+#first{
+    color:white;
+    /* margin-top:; */
+    margin-top:140px;
+    margin-left:10px;
+}
+#second{
+    color:white;
+    margin-left:10px;
+}  
+}

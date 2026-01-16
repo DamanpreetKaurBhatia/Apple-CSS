@@ -1,0 +1,171 @@
+*{
+    margin:0;
+}
+body{
+     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, Helvetica, Arial, sans-serif;
+}
+#container{
+    height: 1400px;
+    /* background-image: url("../images/background.jpg"); */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#menu-toggle{
+    display:none;
+}
+
+#menu-icon{
+    color:white;
+    font-size:26px;
+    cursor:pointer;
+    display:none;
+    float:right;
+    margin-right:15px;
+    margin-top:-10px;
+}
+
+#nav{
+    background-color: black;
+    color:white;
+    width:100%;
+    height:30px;
+    padding-top:10px;
+  
+}
+nav ul{
+    list-style: none;
+    margin-top:12px;
+  
+}
+#nav ul li{
+    display: inline;
+    padding:22px;  
+     font-weight: bold;
+}
+#nav ul li a{
+     color: white;
+     text-decoration: none;
+    
+}
+#logo{
+    height: 30px;
+    width:50px;
+    float: left;
+    margin-left:15px;
+  
+}
+#logoimage{
+    height:50px;
+    width:50px;
+    margin-top:-15px;
+}
+#search{
+    height: 30px;
+    width:50px;
+    float: left;
+    margin-left:660px;
+     /* background-color: blue;   */
+     margin-top:-18px;
+}
+#explore{
+    margin-left:10px;
+    text-align:center;
+    font-size:40px;
+}
+#display{
+    height:auto;
+    background-color: brown;
+    width:100%;
+}
+#iphone{
+    height:550px;
+    width:40%;
+    float:left;
+    border-radius:50px;
+    margin-left:48px;
+    margin-top:10px;
+}
+#phoneimg{
+    height:450px;
+    width:90%;
+    border-radius: 50px;
+    margin-left:48px;
+    margin-top:10px;
+
+}
+#phonedes{
+    font-size:20px;
+    margin-left:160px;
+    margin-top:10px;
+}
+@media (max-width:400px){
+    #nav{
+        height:50px;
+        /* padding-bottom:10px; */
+    }
+     #container{
+        height:auto;
+     }
+    /* hide menu */
+    #list{
+        display:none;
+        width:100%;
+        background:black;
+        margin-top:5px;
+    }
+
+    /* vertical list */
+    #list li{
+        display:block;
+        padding:12px ;
+        text-align:center;
+    }
+
+    /* show hamburger */
+    #menu-icon{
+        display:block;
+    }
+
+    /* hide search */
+    #search{
+        display:none;
+    }
+
+    /* show menu when checked */
+    #menu-toggle:checked ~ #list{
+        display:inline-block;
+    }
+    #explore{
+    margin-left:10px;
+    text-align:center;
+    font-size:40px;
+}
+#display{
+    height:auto;
+    background-color: brown;
+    width:100%;
+}
+#iphone{
+    height:550px;
+    width:90%;
+    float:left;
+    border-radius:50px;
+    margin-left:30px;
+    margin-top:10px;
+}
+#phoneimg{
+    height:450px;
+    width:90%;
+    border-radius: 50px;
+    margin-left:10px;
+    margin-top:10px;
+
+}
+#phonedes{
+    font-size:20px;
+    margin-left:103px;
+    margin-top:10px;
+}
+}
